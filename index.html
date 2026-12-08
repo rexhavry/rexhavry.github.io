@@ -143,11 +143,17 @@
                             Assistant Professor • KK Geofisika Global, FTTM ITB
                         </div>
 
-                        <div class="flex items-start sm:items-center gap-5">
-                            <!-- Foto Profil di Kiri Rexha -->
-                            <div class="relative w-20 h-24 sm:w-24 sm:h-28 rounded-2xl overflow-hidden bg-gradient-to-br from-teal-500 to-teal-700 shadow-lg shadow-teal-950/60 ring-2 ring-teal-400/40 shrink-0 flex items-center justify-center">
-                                <img src="foto-rexha.jpg" alt="Rexha Verdhora Ry, Ph.D." class="w-full h-full object-cover object-[50%_18%]" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
-                                <span class="hidden text-white font-sans font-extrabold text-xl sm:text-2xl">RR</span>
+                        <div class="flex items-start sm:items-center gap-4 sm:gap-5">
+                            <!-- Foto Profil (dengan fallback otomatis ke Monogram RR) -->
+                            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden bg-gradient-to-br from-teal-500 to-teal-700 text-white font-sans font-extrabold text-xl sm:text-2xl flex items-center justify-center shadow-lg shadow-teal-950/60 ring-2 ring-teal-400/40 shrink-0">
+                                <img
+                                    src="foto-rexha.jpg"
+                                    alt="Rexha Verdhora Ry, Ph.D."
+                                    class="w-full h-full object-cover object-top"
+                                    style="transform: scale(2.2); transform-origin: 50% 22%;"
+                                    onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                                />
+                                <span class="hidden">RR</span>
                             </div>
                             <div>
                                 <h1 class="font-sans text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold tracking-tight text-white leading-tight">
@@ -200,22 +206,22 @@
                             <div class="grid grid-cols-2 gap-3">
                                 <div class="rounded-xl bg-slate-900/80 border border-slate-700/60 p-4">
                                     <p class="text-xs text-slate-400">Total Sitasi</p>
-                                    <p class="font-sans text-3xl font-extrabold text-white mt-1">181</p>
+                                    <p id="metric-citations" class="font-sans text-3xl font-extrabold text-white mt-1">181</p>
                                     <p class="text-[11px] text-teal-400 font-medium mt-1">Google Scholar</p>
                                 </div>
                                 <div class="rounded-xl bg-slate-900/80 border border-slate-700/60 p-4">
                                     <p class="text-xs text-slate-400">h-index</p>
-                                    <p class="font-sans text-3xl font-extrabold text-white mt-1">8</p>
+                                    <p id="metric-hindex" class="font-sans text-3xl font-extrabold text-white mt-1">8</p>
                                     <p class="text-[11px] text-amber-400 font-medium mt-1">Indeks Sitasi</p>
                                 </div>
                                 <div class="rounded-xl bg-slate-900/80 border border-slate-700/60 p-4">
                                     <p class="text-xs text-slate-400">i10-index</p>
-                                    <p class="font-sans text-3xl font-extrabold text-white mt-1">7</p>
+                                    <p id="metric-i10index" class="font-sans text-3xl font-extrabold text-white mt-1">7</p>
                                     <p class="text-[11px] text-slate-400 mt-1">&ge; 10 sitasi</p>
                                 </div>
                                 <div class="rounded-xl bg-slate-900/80 border border-slate-700/60 p-4">
                                     <p class="text-xs text-slate-400">Publikasi</p>
-                                    <p class="font-sans text-3xl font-extrabold text-white mt-1">51</p>
+                                    <p id="metric-pubs" class="font-sans text-3xl font-extrabold text-white mt-1">51</p>
                                     <p class="text-[11px] text-slate-400 mt-1">Jurnal &amp; Prosiding</p>
                                 </div>
                                 <div class="col-span-2 rounded-xl bg-slate-900/80 border border-slate-700/60 p-4 flex items-center justify-between">
@@ -439,60 +445,57 @@
         <!-- ==================== 6. SEKSI 4: PENGALAMAN KONSULTAN ==================== -->
         <section id="konsultan" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="max-w-3xl mb-8">
-                    <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Layanan Konsultasi &amp; Industri</span>
-                    <h2 class="font-sans text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Pengalaman Konsultan</h2>
-                    <p class="text-slate-600 text-sm sm:text-base mt-2 leading-relaxed">
-                        Pengalaman jasa konsultansi geofisika, survei seismik pasif, tomografi, dan studi geomekanika untuk industri energi, panas bumi, migas, serta mitigasi bahaya gempa.
-                    </p>
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                    <div class="max-w-2xl">
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-600">Layanan Profesional &amp; Industri</span>
+                        <h2 class="font-sans text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Pengalaman Konsultan</h2>
+                        <p class="text-slate-600 text-sm sm:text-base mt-2 leading-relaxed">
+                            Pengalaman konsultansi geofisika dan seismologi terapan bersama industri minyak &amp; gas, panas bumi, serta mitigasi bahaya gempa bumi.
+                        </p>
+                    </div>
+                    <span id="consult-count" class="text-xs font-semibold text-slate-500 shrink-0">Menampilkan 26 dari 26 proyek</span>
                 </div>
 
-                <!-- Panel Pencarian & Filter Konsultan -->
-                <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 mb-6 space-y-4">
+                <!-- Filter & Pencarian Proyek Konsultan -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 mb-6">
                     <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
                         <div class="md:col-span-7 relative">
                             <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
                             <input
                                 type="text"
-                                id="cons-search"
-                                placeholder="Cari nama proyek, klien/mitra, lokasi, atau metode..."
-                                class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 bg-white text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+                                id="consult-search"
+                                placeholder="Cari nama proyek, lokasi, atau klien/mitra..."
+                                class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50/60 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white focus:border-transparent"
                             />
                         </div>
                         <div class="md:col-span-3">
-                            <select id="cons-year" aria-label="Filter tahun proyek konsultan" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-700 bg-white focus:outline-none focus:ring-2 focus:ring-teal-500">
+                            <select id="consult-year" aria-label="Filter tahun proyek konsultan" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-700 bg-white focus:outline-none focus:ring-2 focus:ring-teal-500">
                                 <option value="Semua">Semua Tahun</option>
                             </select>
                         </div>
                         <div class="md:col-span-2">
-                            <button
-                                type="button"
-                                id="cons-reset"
-                                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-sm font-semibold text-slate-700 transition-colors"
-                            >
+                            <button id="consult-reset" type="button" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm font-semibold text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition-colors">
                                 Reset
                             </button>
                         </div>
                     </div>
-
-                    <div class="pt-3 border-t border-slate-200/70 flex items-center justify-between text-xs text-slate-500">
-                        <span id="cons-count" class="font-medium">Menampilkan 26 dari 26 proyek</span>
-                        <span>Energi • Panas Bumi • Migas • Kebencanaan</span>
-                    </div>
                 </div>
 
-                <!-- Daftar Proyek Konsultan Responsif -->
-                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
-                    <!-- Header Tabel Desktop -->
-                    <div class="hidden md:grid md:grid-cols-12 gap-4 px-6 py-3.5 bg-slate-900 text-white text-xs font-bold uppercase tracking-wider">
-                        <div class="md:col-span-2">Tahun</div>
-                        <div class="md:col-span-7">Proyek</div>
-                        <div class="md:col-span-3">Mitra / Klien</div>
-                    </div>
-
-                    <!-- Baris Proyek -->
-                    <div id="cons-list" class="divide-y divide-slate-200">
-                        <!-- Dirender oleh JavaScript -->
+                <!-- Tabel Proyek Konsultan Responsif -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-slate-900 text-white text-xs uppercase tracking-wider">
+                                    <th class="py-3.5 px-5 font-semibold w-32">Tahun</th>
+                                    <th class="py-3.5 px-5 font-semibold">Proyek</th>
+                                    <th class="py-3.5 px-5 font-semibold w-64">Klien / Mitra</th>
+                                </tr>
+                            </thead>
+                            <tbody id="consult-list" class="divide-y divide-slate-200 text-sm">
+                                <!-- Dirender oleh JavaScript -->
+                            </tbody>
+                        </table>
                     </div>
                 </div>
             </div>
@@ -510,7 +513,7 @@
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">Andri Dian Nugraha</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">Institut Teknologi Bandung</p>
@@ -518,7 +521,7 @@
                         <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-bold shrink-0">ITB</span>
                     </div>
 
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">Sri Widiyantoro</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">Institut Teknologi Bandung</p>
@@ -526,7 +529,7 @@
                         <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-bold shrink-0">ITB</span>
                     </div>
 
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">Phil R. Cummins</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">Australian National University</p>
@@ -534,7 +537,7 @@
                         <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 border border-teal-200 text-[11px] font-bold shrink-0">ANU</span>
                     </div>
 
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">Z. Zulfakriza</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">Institut Teknologi Bandung</p>
@@ -542,7 +545,7 @@
                         <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-bold shrink-0">ITB</span>
                     </div>
 
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">Awali Priyono</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">Institut Teknologi Bandung</p>
@@ -550,7 +553,7 @@
                         <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-bold shrink-0">ITB</span>
                     </div>
 
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">David P. Sahara</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">Institut Teknologi Bandung</p>
@@ -558,7 +561,7 @@
                         <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-bold shrink-0">ITB</span>
                     </div>
 
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">Tedi Yudistira</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">Institut Teknologi Bandung</p>
@@ -566,7 +569,7 @@
                         <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-bold shrink-0">ITB</span>
                     </div>
 
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">Aditya Lesmana</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">Institut Teknologi Bandung</p>
@@ -574,7 +577,7 @@
                         <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-bold shrink-0">ITB</span>
                     </div>
 
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">Babak Hejrani</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">ANU / Geoscience Australia</p>
@@ -582,7 +585,7 @@
                         <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 border border-teal-200 text-[11px] font-bold shrink-0">ANU / GA</span>
                     </div>
 
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">Faiz Muttaqy</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">Badan Riset dan Inovasi Nasional</p>
@@ -590,7 +593,7 @@
                         <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 border border-amber-200 text-[11px] font-bold shrink-0">BRIN</span>
                     </div>
 
-                    <div class="rounded-2xl bg-white border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 transition-colors">
+                    <div class="rounded-2xl bg-slate-50/70 border border-slate-200 p-4 flex items-center justify-between gap-3 hover:border-teal-400 hover:bg-white transition-colors">
                         <div class="min-w-0">
                             <h3 class="font-sans font-bold text-slate-900 text-sm truncate">Kadek Hendrawan Palgunadi</h3>
                             <p class="text-xs text-slate-500 mt-0.5 truncate">ITS Surabaya</p>
@@ -693,7 +696,7 @@
         </section>
     </main>
 
-    <!-- ==================== 8. FOOTER ==================== -->
+    <!-- ==================== 9. FOOTER ==================== -->
     <footer class="bg-[#0f172a] text-slate-400 border-t border-slate-800 py-8">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
             <div class="flex items-center gap-2.5">
@@ -797,7 +800,7 @@
                 });
             });
 
-            // 2. Data 22 Publikasi Ilmiah
+            // 2. Data 22 Publikasi Ilmiah (Fallback jika data.json belum tersedia)
             const publications = [
                 { id: 1, title: "Engineering Bedrock and Basin Geometry beneath Gorontalo City from Joint Inversion of Surface Waves", authors: "Dadang Permana, Sri Widiyantoro, Z. Zulfakriza, Rexha Verdhora Ry, Sigit Pramono, et al.", venue: "Geotechnical and Geological Engineering", year: 2026, type: "Jurnal", citations: 0 },
                 { id: 2, title: "Three-dimensional S-wave velocity structure and crustal heterogeneity across the Sumatran forearc–back-arc system of Indonesia revealed by ambient noise tomography", authors: "Nurpujiono, Z. Zulfakriza, Andri Dian Nugraha, Rexha Verdhora Ry, Aditya Lesmana, et al.", venue: "Tectonophysics", year: 2026, type: "Jurnal", citations: 0 },
@@ -823,15 +826,19 @@
                 { id: 22, title: "Penentuan Hiposenter Gempa Mikro Menggunakan Metode Inversi Simulated Annealing pada Lapangan Geotermal “RR”", authors: "RV Ry, AD Nugraha", venue: "Jurnal Geofisika 13 (1), 23-31", year: 2012, type: "Jurnal", citations: 3 }
             ];
 
-            // Isi dropdown tahun
+            // Isi dropdown tahun publikasi
             const yearSelect = document.getElementById('pub-year');
-            const uniqueYears = [...new Set(publications.map(p => p.year))].sort((a, b) => b - a);
-            uniqueYears.forEach(yr => {
-                const opt = document.createElement('option');
-                opt.value = String(yr);
-                opt.textContent = String(yr);
-                yearSelect.appendChild(opt);
-            });
+            function populatePubYears() {
+                yearSelect.innerHTML = '<option value="Semua">Semua Tahun</option>';
+                const uniqueYears = [...new Set(publications.map(p => p.year).filter(Boolean))].sort((a, b) => b - a);
+                uniqueYears.forEach(yr => {
+                    const opt = document.createElement('option');
+                    opt.value = String(yr);
+                    opt.textContent = String(yr);
+                    yearSelect.appendChild(opt);
+                });
+            }
+            populatePubYears();
 
             let activeType = 'Semua';
             const searchInput = document.getElementById('pub-search');
@@ -893,7 +900,7 @@
                     >
                         <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                             <div class="flex flex-wrap items-center gap-2">
-                                <span class="px-2.5 py-0.5 rounded-md bg-slate-900 text-white text-xs font-bold">${pub.year}</span>
+                                <span class="px-2.5 py-0.5 rounded-md bg-slate-900 text-white text-xs font-bold">${pub.year || '-'}</span>
                                 <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold border ${getTypeBadgeClass(pub.type)}">
                                     ${pub.type}
                                 </span>
@@ -945,117 +952,146 @@
 
             renderPublications();
 
-            // 2b. Data 26 Proyek Pengalaman Konsultan
-            const consultingProjects = [
-                { year: "2026 – 2027", years: ["2026", "2027"], project: "Survey, Acquisition, Processing of Low-Frequency Passive Seismic in Banyuasin-Semanggi-Kawengan-Nglobo, East Java", client: "Pertamina EP Cepu - Zona 11" },
-                { year: "2026 – 2027", years: ["2026", "2027"], project: "Development of 3D Anisotropy Seismic Noise Tomography for Permeable Zone Mapping in Kamojang Geothermal Field", client: "Pertamina TIU LC" },
-                { year: "2027", years: ["2027"], project: "Service of Geomechanics Study based on Microearthquakes Data in Kamojang Geothermal Field", client: "Pertamina Geothermal Energy" },
-                { year: "2026", years: ["2026"], project: "Survey EM, Gravity and ANT in Poksay Merah dan Karang Puri Structure", client: "PHE Tuban East Java" },
-                { year: "2025 – 2026", years: ["2025", "2026"], project: "Development of Shear Wave Splitting (SWS) Resolution for Characterization of Permeable Zone at Geothermal Field", client: "Pertamina Geothermal Research TD 1" },
-                { year: "2025 – 2026", years: ["2025", "2026"], project: "Survey of Low-Frequency Passive Seismic (Acquisition, Processing, and Interpretation) in Pulau Panjang Field, Sumatra", client: "Pertamina EP Regional 1 - Zona 1" },
-                { year: "2025", years: ["2025"], project: "Hypocenter Relocation and Geomechanics Analysis for Microearthquakes Data in Lumut Balai", client: "Pertamina Geothermal Energy" },
-                { year: "2025 – 2026", years: ["2025", "2026"], project: "Implementation of Passive Seismic Interferometry and Prospect Mapping for Natural Hydrogen in Bahodopi", client: "Pertamina Exploration Research TD 1" },
-                { year: "2025 – 2026", years: ["2025", "2026"], project: "Development of 3D Anisotropy Seismic Noise Tomography for Permeable Zone Mapping in Karaha Geothermal Field", client: "Pertamina Geothermal Research TD 1" },
-                { year: "2025", years: ["2025"], project: "Microtremor HVSR Geophysical Survey for Earthquake Hazard Assessment in Saumlaki", client: "INPEX" },
-                { year: "2025", years: ["2025"], project: "Survey of Low-Frequency Passive Seismic (Study, Acquisition, Processing, and Interpretation) in Prabumulih Field, Sumatra", client: "Pertamina EP Regional 1 - Zona 4" },
-                { year: "2025", years: ["2025"], project: "Reprocessing of Low-Frequency Passive Seismic Data in Prabumulih Field, Sumatra", client: "Pertamina EP Regional 1 - Zona 4" },
-                { year: "2025", years: ["2025"], project: "Survey of Low-Frequency Passive Seismic & Ambient Noise Tomography in Mudi-Interfield East Java", client: "Pertamina EP Regional 4 - Zona 11" },
-                { year: "2024 – 2025", years: ["2024", "2025"], project: "Development of Passive Seismic Interferometry for Sub-Volcanic Reservoir Imaging", client: "Pertamina Exploration Research TD 1" },
-                { year: "2024", years: ["2024"], project: "Hypocenter Relocation and Geomechanics for Microearthquakes Data in Ulubelu", client: "Pertamina Geothermal Energy" },
-                { year: "2024", years: ["2024"], project: "Development of Shear Wave Splitting (SWS) for Characterization of Permeable Zone at Geothermal Field", client: "Pertamina Geothermal Research TD 1" },
-                { year: "2024", years: ["2024"], project: "Acquisition of Low Frequency Passive Seismic (LFPS) & Ambient Noise Tomography (ANT) in Sangatta Field, East Kalimantan", client: "Pertamina EP Regional 3 - Zona 9" },
-                { year: "2023", years: ["2023"], project: "Integrated Study of Balam South Pilot Reinjection Surveillance using Time-Lapse Low-Frequency Passive Seismic", client: "Pertamina Hulu Rokan" },
-                { year: "2023", years: ["2023"], project: "Acquisition of Low-Frequency Passive Seismic in Rokan, Riau", client: "Pertamina Hulu Rokan" },
-                { year: "2023", years: ["2023"], project: "Survey of Passive Seismic and Ambient Noise Tomography in Berau, South Bengara", client: "SDA South Bengara II" },
-                { year: "2017", years: ["2017"], project: "Passive Seismic Tomography and Micro-earthquake Monitoring for Oil & Gas Exploration", client: "Geowave & Pusat Survei Geologi" },
-                { year: "2017", years: ["2017"], project: "Survey of Micro-earthquake for Geothermal Monitoring", client: "Geodipa" },
-                { year: "2015 – 2017", years: ["2015", "2016", "2017"], project: "Research & Development on Micro-earthquake Method for Geothermal Monitoring", client: "Pertamina UTC" },
-                { year: "2015", years: ["2015"], project: "Passive Seismic Survey for Hydrocarbon Prospect in Babai Tanjung Block, Central Kalimantan", client: "Komodo Energy" },
-                { year: "2015", years: ["2015"], project: "Passive Seismic Survey for Hydrocarbon Prospect in West and South Mudi, Tuban, East Java", client: "JOB Pertamina Petrochina East Java" },
-                { year: "2014 – 2015", years: ["2014", "2015"], project: "Sanga-sanga Coal Bed Methane: Development of Borehole Micro-seismic", client: "BP" }
+            // Auto-load data terbaru dari data.json (hasil GitHub Actions: SerpAPI & Scopus API)
+            fetch('data.json?t=' + Date.now())
+                .then(res => res.ok ? res.json() : null)
+                .then(data => {
+                    if (!data || !data.scholar) return;
+
+                    // 1. Update Metrik Akademik
+                    const m = data.scholar.metrics || {};
+                    if (m.citations != null && document.getElementById('metric-citations')) {
+                        document.getElementById('metric-citations').textContent = m.citations;
+                    }
+                    if (m.h_index != null && document.getElementById('metric-hindex')) {
+                        document.getElementById('metric-hindex').textContent = m.h_index;
+                    }
+                    if (m.i10_index != null && document.getElementById('metric-i10index')) {
+                        document.getElementById('metric-i10index').textContent = m.i10_index;
+                    }
+                    if (data.scholar.total_publications && document.getElementById('metric-pubs')) {
+                        document.getElementById('metric-pubs').textContent = data.scholar.total_publications;
+                    }
+
+                    // 2. Update Daftar Publikasi jika tersedia
+                    if (Array.isArray(data.scholar.publications) && data.scholar.publications.length > 0) {
+                        publications.length = 0;
+                        publications.push(...data.scholar.publications);
+
+                        const allTab = document.querySelector('.pub-tab[data-type="Semua"]');
+                        if (allTab) allTab.textContent = `Semua (${publications.length})`;
+
+                        populatePubYears();
+                        renderPublications();
+                    }
+                })
+                .catch(() => {
+                    // Jika data.json belum ada, tetap gunakan data bawaan di index.html
+                });
+
+            // 3. Data 26 Pengalaman Konsultan
+            const consultProjects = [
+                { year: "2026 - 2027", project: "Survey, Acquisition, Processing of Low-Frequency Passive Seismic in Banyuasin-Semanggi-Kawengan-Nglobo, East Java", client: "Pertamina EP Cepu - Zona 11" },
+                { year: "2026 - 2027", project: "Development of 3D Anisotropy Seismic Noise Tomography for Permeable Zone Mapping in Kamojang Geothermal Field", client: "Pertamina TIU LC" },
+                { year: "2027", project: "Service of Geomechanics Study based on Microearthquakes Data in Kamojang Geothermal Field", client: "Pertamina Geothermal Energy" },
+                { year: "2026", project: "Survey EM, Gravity and ANT in Poksay Merah dan Karang Puri Structure", client: "PHE Tuban East Java" },
+                { year: "2025 - 2026", project: "Development of Shear Wave Splitting (SWS) Resolution for Characterization of Permeable Zone at Geothermal Field", client: "Pertamina Geothermal Research TD 1" },
+                { year: "2025 - 2026", project: "Survey of Low-Frequency Passive Seismic (Acquisition, Processing, and Interpretation) in Pulau Panjang Field, Sumatra", client: "Pertamina EP Regional 1 - Zona 1" },
+                { year: "2025", project: "Hypocenter Relocation and Geomechanics Analysis for Microearthquakes Data in Lumut Balai", client: "Pertamina Geothermal Energy" },
+                { year: "2025 - 2026", project: "Implementation of Passive Seismic Interferometry and Prospect Mapping for Natural Hydrogen in Bahodopi", client: "Pertamina Exploration Research TD 1" },
+                { year: "2025 - 2026", project: "Development of 3D Anisotropy Seismic Noise Tomography for Permeable Zone Mapping in Karaha Geothermal Field", client: "Pertamina Geothermal Research TD 1" },
+                { year: "2025", project: "Microtremor HVSR Geophysical Survey for Earthquake Hazard Assessment in Saumlaki", client: "INPEX" },
+                { year: "2025", project: "Survey of Low-Frequency Passive Seismic (Study, Acquisition, Processing, and Interpretation) in Prabumulih Field, Sumatra", client: "Pertamina EP Regional 1 - Zona 4" },
+                { year: "2025", project: "Reprocessing of Low-Frequency Passive Seismic Data in Prabumulih Field, Sumatra", client: "Pertamina EP Regional 1 - Zona 4" },
+                { year: "2025", project: "Survey of Low-Frequency Passive Seismic & Ambient Noise Tomography in Mudi-Interfield East Java", client: "Pertamina EP Regional 4 - Zona 11" },
+                { year: "2024 - 2025", project: "Development of Passive Seismic Interferometry for Sub-Volcanic Reservoir Imaging", client: "Pertamina Exploration Research TD 1" },
+                { year: "2024", project: "Hypocenter Relocation and Geomechanics for Microearthquakes Data in Ulubelu", client: "Pertamina Geothermal Energy" },
+                { year: "2024", project: "Development of Shear Wave Splitting (SWS) for Characterization of Permeable Zone at Geothermal Field", client: "Pertamina Geothermal Research TD 1" },
+                { year: "2024", project: "Acquisition of Low Frequency Passive Seismic (LFPS) & Ambient Noise Tomography (ANT) in Sangatta Field, East Kalimantan", client: "Pertamina EP Regional 3 - Zona 9" },
+                { year: "2023", project: "Integrated Study of Balam South Pilot Reinjection Surveillance using Time-Lapse Low-Frequency Passive Seismic", client: "Pertamina Hulu Rokan" },
+                { year: "2023", project: "Acquisition of Low-Frequency Passive Seismic in Rokan, Riau", client: "Pertamina Hulu Rokan" },
+                { year: "2023", project: "Survey of Passive Seismic and Ambient Noise Tomography in Berau, South Bengara", client: "SDA South Bengara II" },
+                { year: "2017", project: "Passive Seismic Tomography and Micro-earthquake Monitoring for Oil & Gas Exploration", client: "Geowave & Pusat Survei Geologi" },
+                { year: "2017", project: "Survey of Micro-earthquake for Geothermal Monitoring", client: "Geodipa" },
+                { year: "2015 - 2017", project: "Research & Development on Micro-earthquake Method for Geothermal Monitoring", client: "Pertamina UTC" },
+                { year: "2015", project: "Passive Seismic Survey for Hydrocarbon Prospect in Babai Tanjung Block, Central Kalimantan", client: "Komodo Energy" },
+                { year: "2015", project: "Passive Seismic Survey for Hydrocarbon Prospect in West and South Mudi, Tuban, East Java", client: "JOB Pertamina Petrochina East Java" },
+                { year: "2014 - 2015", project: "Sanga-sanga Coal Bed Methane: Development of Borehole Micro-seismic", client: "BP" }
             ];
 
-            const consSearchInput = document.getElementById('cons-search');
-            const consYearSelect = document.getElementById('cons-year');
-            const consResetBtn = document.getElementById('cons-reset');
-            const consListEl = document.getElementById('cons-list');
-            const consCountEl = document.getElementById('cons-count');
+            const consultSearch = document.getElementById('consult-search');
+            const consultYear = document.getElementById('consult-year');
+            const consultReset = document.getElementById('consult-reset');
+            const consultListEl = document.getElementById('consult-list');
+            const consultCountEl = document.getElementById('consult-count');
 
-            // Isi dropdown tahun proyek konsultan secara otomatis
-            const uniqueConsYears = [...new Set(consultingProjects.flatMap(item => item.years))].sort((a, b) => Number(b) - Number(a));
-            uniqueConsYears.forEach(yr => {
+            // Isi dropdown tahun proyek konsultan
+            const consultYearsSet = new Set();
+            consultProjects.forEach(item => {
+                const matches = item.year.match(/\d{4}/g);
+                if (matches) matches.forEach(y => consultYearsSet.add(y));
+            });
+            [...consultYearsSet].sort((a, b) => Number(b) - Number(a)).forEach(yr => {
                 const opt = document.createElement('option');
                 opt.value = yr;
                 opt.textContent = yr;
-                consYearSelect.appendChild(opt);
+                consultYear.appendChild(opt);
             });
 
-            function renderConsulting() {
-                const q = consSearchInput.value.toLowerCase().trim();
-                const selectedYear = consYearSelect.value;
+            function renderConsultProjects() {
+                const q = consultSearch.value.toLowerCase().trim();
+                const yr = consultYear.value;
 
-                const filtered = consultingProjects.filter(item => {
-                    const matchYear = selectedYear === 'Semua' || item.years.includes(selectedYear);
-                    const matchQuery = !q ||
+                const filtered = consultProjects.filter(item => {
+                    const matchYr = yr === 'Semua' || item.year.includes(yr);
+                    const matchQ = !q ||
                         item.project.toLowerCase().includes(q) ||
                         item.client.toLowerCase().includes(q) ||
                         item.year.toLowerCase().includes(q);
-                    return matchYear && matchQuery;
+                    return matchYr && matchQ;
                 });
 
-                consCountEl.textContent = `Menampilkan ${filtered.length} dari ${consultingProjects.length} proyek`;
+                consultCountEl.textContent = `Menampilkan ${filtered.length} dari ${consultProjects.length} proyek`;
 
                 if (filtered.length === 0) {
-                    consListEl.innerHTML = `
-                        <div class="p-10 text-center text-sm text-slate-500">
-                            Tidak ada proyek konsultansi yang sesuai dengan kata kunci atau tahun yang dipilih.
-                        </div>
+                    consultListEl.innerHTML = `
+                        <tr>
+                            <td colspan="3" class="py-8 px-5 text-center text-slate-500 text-sm">
+                                Tidak ada proyek konsultan yang sesuai dengan pencarian atau filter yang dipilih.
+                            </td>
+                        </tr>
                     `;
                     return;
                 }
 
-                consListEl.innerHTML = filtered.map(item => `
-                    <div class="p-4 sm:px-6 sm:py-4 hover:bg-slate-50/80 transition-colors">
-                        <div class="grid grid-cols-1 md:grid-cols-12 gap-2.5 md:gap-4 items-start md:items-center">
-                            <!-- Tahun -->
-                            <div class="md:col-span-2 flex flex-wrap items-center gap-2">
-                                <span class="inline-flex items-center px-2.5 py-1 rounded-md bg-slate-900 text-white text-xs font-bold whitespace-nowrap">
-                                    ${item.year}
-                                </span>
-                                <span class="md:hidden inline-flex items-center px-2.5 py-1 rounded-md bg-teal-50 text-teal-700 border border-teal-200 text-xs font-semibold">
-                                    ${item.client}
-                                </span>
-                            </div>
-
-                            <!-- Proyek -->
-                            <div class="md:col-span-7">
-                                <p class="text-sm font-medium text-slate-800 leading-snug">
-                                    ${item.project}
-                                </p>
-                            </div>
-
-                            <!-- Mitra / Klien (Desktop) -->
-                            <div class="hidden md:flex md:col-span-3 justify-start">
-                                <span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 border border-teal-200 text-xs font-semibold leading-snug">
-                                    ${item.client}
-                                </span>
-                            </div>
-                        </div>
-                    </div>
+                consultListEl.innerHTML = filtered.map(item => `
+                    <tr class="hover:bg-teal-50/40 transition-colors">
+                        <td class="py-3.5 px-5 align-top whitespace-nowrap">
+                            <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 text-slate-800 text-xs font-bold border border-slate-200">
+                                ${item.year}
+                            </span>
+                        </td>
+                        <td class="py-3.5 px-5 align-top text-slate-800 font-medium leading-relaxed">
+                            ${item.project}
+                        </td>
+                        <td class="py-3.5 px-5 align-top text-slate-600 text-xs sm:text-sm font-semibold">
+                            ${item.client}
+                        </td>
+                    </tr>
                 `).join('');
             }
 
-            consSearchInput.addEventListener('input', renderConsulting);
-            consYearSelect.addEventListener('change', renderConsulting);
-            consResetBtn.addEventListener('click', () => {
-                consSearchInput.value = '';
-                consYearSelect.value = 'Semua';
-                renderConsulting();
+            consultSearch.addEventListener('input', renderConsultProjects);
+            consultYear.addEventListener('change', renderConsultProjects);
+            consultReset.addEventListener('click', () => {
+                consultSearch.value = '';
+                consultYear.value = 'Semua';
+                renderConsultProjects();
             });
 
-            renderConsulting();
+            renderConsultProjects();
 
-            // 3. Modal Detail Publikasi & Salin Sitasi APA
+            // 4. Modal Detail Publikasi & Salin Sitasi APA
             const modal = document.getElementById('pub-modal');
             const modalTitle = document.getElementById('modal-title');
             const modalAuthors = document.getElementById('modal-authors');
@@ -1070,7 +1106,7 @@
 
             function openModal(pub) {
                 modalBadges.innerHTML = `
-                    <span class="px-2.5 py-0.5 rounded-md bg-slate-900 text-white text-xs font-bold">${pub.year}</span>
+                    <span class="px-2.5 py-0.5 rounded-md bg-slate-900 text-white text-xs font-bold">${pub.year || '-'}</span>
                     <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold border ${getTypeBadgeClass(pub.type)}">
                         ${pub.type}
                     </span>
@@ -1078,13 +1114,13 @@
                 `;
                 modalTitle.textContent = pub.title;
                 modalAuthors.innerHTML = highlightAuthor(pub.authors);
-                modalVenue.textContent = `${pub.venue} (${pub.year})`;
-                modalSummary.textContent = `Publikasi kategori ${pub.type} tahun ${pub.year} yang diterbitkan pada ${pub.venue}. Bagian dari kontribusi riset seismologi, tomografi seismik, dan geofisika terapan oleh tim peneliti.`;
+                modalVenue.textContent = `${pub.venue}${pub.year ? ` (${pub.year})` : ''}`;
+                modalSummary.textContent = `Publikasi kategori ${pub.type}${pub.year ? ` tahun ${pub.year}` : ''} yang diterbitkan pada ${pub.venue}. Bagian dari kontribusi riset seismologi, tomografi seismik, dan geofisika terapan oleh tim peneliti.`;
 
-                currentApaText = `${pub.authors} (${pub.year}). ${pub.title}. ${pub.venue}.`;
+                currentApaText = `${pub.authors} (${pub.year || 'n.d.'}). ${pub.title}. ${pub.venue}.`;
                 modalApa.textContent = currentApaText;
                 copyApaLabel.textContent = 'Salin Sitasi APA';
-                modalScholarLink.href = `https://scholar.google.co.id/scholar?q=${encodeURIComponent(pub.title)}`;
+                modalScholarLink.href = pub.link || `https://scholar.google.co.id/scholar?q=${encodeURIComponent(pub.title)}`;
 
                 modal.classList.remove('hidden');
                 modal.classList.add('flex');
@@ -1127,7 +1163,7 @@
                 if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
             });
 
-            // 4. Toast & Formulir Kontak
+            // 5. Toast & Formulir Kontak
             const toast = document.getElementById('toast');
             const toastTitle = document.getElementById('toast-title');
             const toastMsg = document.getElementById('toast-msg');
