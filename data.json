@@ -1,0 +1,498 @@
+{
+  "last_updated": "2026-12-08 11:34 UTC",
+  "scholar": {
+    "metrics": {
+      "citations": 190,
+      "h_index": 9,
+      "i10_index": 7
+    },
+    "total_publications": 48,
+    "publications": [
+      {
+        "id": 1,
+        "title": "Engineering Bedrock and Basin Geometry beneath Gorontalo City from Joint Inversion of Surface Waves",
+        "authors": "D Permana, S Widiyantoro, Z Zulfakriza, M Ridwan, RV Ry, YD Persada, ...",
+        "venue": "Geotechnical and Geological Engineering 44 (8), 400, 2026",
+        "year": 2026,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:e5wmG9Sq2KIC"
+      },
+      {
+        "id": 2,
+        "title": "Attenuation Structure Beneath the 2022 MW5.6 Cianjur Earthquake Seismogenic Zone: New Insights From a Local Temporary Seismograph Network",
+        "authors": "TA Ryanto, AD Nugraha, Z Zulfakriza, A Lesmana, RV Ry, F Muttaqy, ...",
+        "venue": "Earthquake Science, 2026",
+        "year": 2026,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:TQgYirikUcIC"
+      },
+      {
+        "id": 3,
+        "title": "A Gaussian Adaptive Particle Swarm Optimisation (G-APSO) Algorithm to Invert Rayleigh Wave Dispersion",
+        "authors": "AS Putra, AD Nugraha, RV Ry, W Srigutomo",
+        "venue": "Earthquake Science, 2026",
+        "year": 2026,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:ZeXyd9-uunAC"
+      },
+      {
+        "id": 4,
+        "title": "Three-dimensional S-wave velocity structure and crustal heterogeneity across the Sumatran forearc–back-arc system of Indonesia revealed by ambient noise tomography",
+        "authors": "AD Nugraha, A Priyono, N Heryandoko, RV Ry, S Widiyantoro, K Ibrahim, ...",
+        "venue": "Tectonophysics, 231350, 2026",
+        "year": 2026,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:HDshCWvjkbEC"
+      },
+      {
+        "id": 5,
+        "title": "Integration of MHVSR and Geoelectrical Methods for Groundwater Potential Study in the Luk Ulo Karangsambung Area",
+        "authors": "AI Maula, RV Ry, D Abdurrahman, S Bijaksana",
+        "venue": "8th Asia Pacific Meeting on Near Surface Geoscience & Engineering 2026 (1), 1-5, 2026",
+        "year": 2026,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:R3hNpaxXUhUC"
+      },
+      {
+        "id": 6,
+        "title": "Shear-wave anisotropy in the 2022 Mw 5.6 Cianjur earthquake area, Indonesia",
+        "authors": "RV Ry, AD Nugraha, F Muttaqy, Z Zulfakriza, KH Palgunadi, ...",
+        "venue": "Natural Hazards 122 (9), 389, 2026",
+        "year": 2026,
+        "type": "Jurnal",
+        "citations": 1,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:hFOr9nPyWt4C"
+      },
+      {
+        "id": 7,
+        "title": "Crustal Structure of Java, Indonesia, from Ambient Noise Tomography: Implications for Regional Tectonics",
+        "authors": "Iskandarsyah, A Dian Nugraha, Z Zulfakriza, I Meilano, B Pranata, ...",
+        "venue": "EGUsphere 2026, 1-17, 2026",
+        "year": 2026,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:mB3voiENLucC"
+      },
+      {
+        "id": 8,
+        "title": "Seismic velocity structure beneath the source region of the 2019 Ambon earthquake (Mw 6.5), Indonesia, from local earthquake tomography",
+        "authors": "AD Nugraha, F Muttaqy, RV Ry, P Supendi, S Rosalia, DP Sahara, ...",
+        "venue": "Earth, Planets and Space 78 (1), 76, 2026",
+        "year": 2026,
+        "type": "Jurnal",
+        "citations": 4,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:-f6ydRqryjwC"
+      },
+      {
+        "id": 9,
+        "title": "Joint Convention on Earth Science and Resources Engineering 2025 (JCS 2025): Sustainable Energy Resilience and Indonesia’s Path to Self-Sufficiency",
+        "authors": "RV Ry, MA Wicaksono, N Azwar, TA Rivai, I Kurnia, KH Palgunadi, ...",
+        "venue": "IOP Conference Series. Earth and Environmental Science 1590 (1), 011001, 2026",
+        "year": 2026,
+        "type": "Prosiding/Konferensi",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:hC7cP41nSMkC"
+      },
+      {
+        "id": 10,
+        "title": "Automated First-arrival Phase Picking on the 2022 Cianjur Aftershock Earthquakes Using Machine Learning",
+        "authors": "P Khaerunnisa, R Verdhora Ry, A Dian Nugraha",
+        "venue": "IOP Conference Series: Earth and Environmental Science 1590 (1), 012008, 2026",
+        "year": 2026,
+        "type": "Prosiding/Konferensi",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:qUcmZB5y_30C"
+      },
+      {
+        "id": 11,
+        "title": "The 49th HAGI Annual Scientific Meeting on Geoscience 2024: Shaping Sustainable Futures Through Geophysical Insight",
+        "authors": "S Isnianto, Muhajir, AH Basundara, Z Zulfakriza, RV Ry, H Mubarak, ...",
+        "venue": "IOP Conference Series: Earth and Environmental Science 1547 (1), 011001, 2025",
+        "year": 2025,
+        "type": "Prosiding/Konferensi",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:7PzlFSSx8tAC"
+      },
+      {
+        "id": 12,
+        "title": "Revealing the shear-wave velocity structure of Tangkuban Parahu Volcano, West Java, Indonesia using Ambient Noise Tomography",
+        "authors": "A Lesmana, A Priyono, AD Nugraha, S Rosalia, DP Sahara, RV Ry, ...",
+        "venue": "Journal of Volcanology and Geothermal Research 465, 108371, 2025",
+        "year": 2025,
+        "type": "Jurnal",
+        "citations": 3,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:QIV2ME_5wuYC"
+      },
+      {
+        "id": 13,
+        "title": "Seismic Attenuation Operator (t*) Estimation using The Particle Swarm Optimization Algorithm: Case Study on Earthquake Aftershocks and Synthetic Data",
+        "authors": "TA Ryanto, AD Nugraha, Zulfakriza, AS Putra, RV Ry, A Lesmana, ...",
+        "venue": "Proceedings of the 2025 9th International Conference on Intelligent Systems …, 2025",
+        "year": 2025,
+        "type": "Prosiding/Konferensi",
+        "citations": 1,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:L8Ckcad2t8MC"
+      },
+      {
+        "id": 14,
+        "title": "Estimation of Shear Wave Velocity (Vs) Using Earthquake Horizontal-to-Vertical Spectral Ratio (EHVSR) Method and Cianjur 2022 Aftershock Data",
+        "authors": "FD Pangestu, R Verdhora Ry, Z Zulfakriza, A Lesmana",
+        "venue": "IOP Conference Series: Earth and Environmental Science 1458 (1), 012030, 2025",
+        "year": 2025,
+        "type": "Prosiding/Konferensi",
+        "citations": 3,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:9ZlFYXVOiuMC"
+      },
+      {
+        "id": 15,
+        "title": "The 5th Southeast Asian Conference on Geophysics (SEACG) 2024: Geophysics Role in Sustainable Energy, Environments, and Mitigation",
+        "authors": "RV Ry, Z Zulfakriza, I Gunawan",
+        "venue": "IOP Conference Series: Earth and Environmental Science 1458 (1), 011001, 2025",
+        "year": 2025,
+        "type": "Prosiding/Konferensi",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:mVmsd5A6BfQC"
+      },
+      {
+        "id": 16,
+        "title": "Time-Lapse Monitoring of Injected Fluid Migration in Hydrocarbon Reservoir using Low-Frequency Passive Seismic",
+        "authors": "T Jannah, R Verdhora Ry",
+        "venue": "IOP Conference Series: Earth and Environmental Science 1458 (1), 012004, 2025",
+        "year": 2025,
+        "type": "Prosiding/Konferensi",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:Wp0gIr-vW9MC"
+      },
+      {
+        "id": 17,
+        "title": "Geometrically complex, relatively weak, and subcritically stressed Lembang fault may lead to a magnitude 7.0 earthquake",
+        "authors": "KH Palgunadi, AVH Simanjuntak, RV Ry, MR Daryono, S Widiyantoro, ...",
+        "venue": "Journal of Engineering and Technological Sciences 57 (1), 129-144, 2025",
+        "year": 2025,
+        "type": "Jurnal",
+        "citations": 9,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:aqlVkmm33-oC"
+      },
+      {
+        "id": 18,
+        "title": "Seismic source analysis of the destructive earthquake November 21, 2022, Mw 5.6 Cianjur (Indonesia) from relocated aftershock",
+        "authors": "Z Zulfakriza, AD Nugraha, N Heryandoko, RV Ry, F Muttaqy, A Andika, ...",
+        "venue": "Scientific Reports 14 (1), 12142, 2024",
+        "year": 2024,
+        "type": "Jurnal",
+        "citations": 28,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:qxL8FJ1GzNcC"
+      },
+      {
+        "id": 19,
+        "title": "On the use of low-frequency passive seismic as a direct hydrocarbon indicator: A case study at Banyubang oil field, Indonesia",
+        "authors": "A Priyono, RV Ry, AD Nugraha, A Lesmana, BS Prabowo, YM Husni, ...",
+        "venue": "Open Geosciences 16 (1), 20220587, 2024",
+        "year": 2024,
+        "type": "Jurnal",
+        "citations": 13,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:M3ejUd6NZC8C"
+      },
+      {
+        "id": 20,
+        "title": "Cianjur M5. 6 earthquake aftershock survey (CEAS) using ITB temporary seismographs",
+        "authors": "MF Azhari, AD Nugraha, Z Zulfakriza, RV Ry, A Lesmana, AS Putra, ...",
+        "venue": "IOP Conference Series: Earth and Environmental Science 1245 (1), 012026, 2023",
+        "year": 2023,
+        "type": "Prosiding/Konferensi",
+        "citations": 3,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:4TOpqqG69KYC"
+      },
+      {
+        "id": 21,
+        "title": "3-D shallow shear velocity structure of the Jakarta Basin from transdimensional ambient noise tomography",
+        "authors": "RV Ry, PR Cummins, B Hejrani, S Widiyantoro",
+        "venue": "Geophysical Journal International 234 (3), 1916-1932, 2023",
+        "year": 2023,
+        "type": "Jurnal",
+        "citations": 18,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:ULOm3_A8WrAC"
+      },
+      {
+        "id": 22,
+        "title": "Generating 1D depth profile of shear-wave velocity from ambient noise cross-correlation: application to Jakarta array",
+        "authors": "RV Ry, PR Cummins, S Widiyantoro",
+        "venue": "IOP Conference Series: Earth and Environmental Science 1227 (1), 012010, 2023",
+        "year": 2023,
+        "type": "Prosiding/Konferensi",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:YOwf2qJgpHMC"
+      },
+      {
+        "id": 23,
+        "title": "Imaging Site and Basin Structure beneath Greater Jakarta, Indonesia and its Implications for Earthquake-Induced Resonance",
+        "authors": "RV Ry",
+        "venue": "The Australian National University, 2023",
+        "year": 2023,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:_kc_bZDykSQC"
+      },
+      {
+        "id": 24,
+        "title": "Seismic ambient noise tomography in the Jakarta Basin, Indonesia",
+        "authors": "R Ry, P Cummins, B Hejrani, S Widiyantoro",
+        "venue": "AGU Fall Meeting Abstracts 2021, S34C-08, 2021",
+        "year": 2021,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:MXK_kJrjxJIC"
+      },
+      {
+        "id": 25,
+        "title": "Shallow shear-wave velocity beneath Jakarta, Indonesia revealed by body-wave polarization analysis",
+        "authors": "RV Ry, P Cummins, S Widiyantoro",
+        "venue": "Geosciences 9 (9), 386, 2019",
+        "year": 2019,
+        "type": "Jurnal",
+        "citations": 10,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:5nxA0vEk-isC"
+      },
+      {
+        "id": 26,
+        "title": "Shear Velocity (VS) Estimation with HVSR (Horizontal to Vertical Spectrum Ratio) Curve Inversion Method of Microtremor Measurement in Bandung Basin",
+        "authors": "N Luthfiyani, T Yudistira, VR Rexha",
+        "venue": "IOP Conference Series: Earth and Environmental Science 318 (1), 012034, 2019",
+        "year": 2019,
+        "type": "Prosiding/Konferensi",
+        "citations": 2,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:0EnyYjriUFMC"
+      },
+      {
+        "id": 27,
+        "title": "Horizontal-to-vertical spectral ratio (HVSR) method for earthquake risk determination of Jakarta City with microtremor data",
+        "authors": "R Widia Pamungkas Isburhan, G Nuraeni, R Verdhora Ry, T Yudistira, ...",
+        "venue": "IOP Conference Series: Earth and Environmental Science 318 (1), 012033, 2019",
+        "year": 2019,
+        "type": "Prosiding/Konferensi",
+        "citations": 21,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:hqOjcs7Dif8C"
+      },
+      {
+        "id": 28,
+        "title": "The preliminary results of Lindu software: a free seismological data processing using python framework",
+        "authors": "Y Styawan, PP Andika, C Suhendi, R Firdaus, MRP Sudibyo, IF Erlangga, ...",
+        "venue": "IOP Conference Series: Earth and Environmental Science 311 (1), 012078, 2019",
+        "year": 2019,
+        "type": "Prosiding/Konferensi",
+        "citations": 1,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:UebtZRa9Y70C"
+      },
+      {
+        "id": 29,
+        "title": "Borehole microseismic imaging of hydraulic fracturing: A pilot study on a coal bed methane reservoir in Indonesia",
+        "authors": "RV Ry, T Septyana, S Widiyantoro, AD Nugraha, A Ardjuna",
+        "venue": "J. Eng. Technol. Sci 51 (1), 251-271, 2019",
+        "year": 2019,
+        "type": "Jurnal",
+        "citations": 12,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:roLk4NBRz8UC"
+      },
+      {
+        "id": 30,
+        "title": "Implementation of GMSTech–a New Practical Software for Microseismic Data Processing–for Estimating Event Source Parameters",
+        "authors": "RV Ry, DP Sahara, M Rohaman, C Suhendi, KH Palgunadi, ...",
+        "venue": "Journal of Physics: Conference Series 1204 (1), 012096, 2019",
+        "year": 2019,
+        "type": "Prosiding/Konferensi",
+        "citations": 6,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:Se3iqnhoufwC"
+      },
+      {
+        "id": 31,
+        "title": "The preliminary results of GMSTech: A software development for microseismic characterization",
+        "authors": "M Rohaman, C Suhendi, R Verdhora Ry, B Sugiartono Prabowo, ...",
+        "venue": "IOP Conference Series: Earth and Environmental Science 62 (1), 012024, 2017",
+        "year": 2017,
+        "type": "Prosiding/Konferensi",
+        "citations": 4,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:WF5omc3nYNoC"
+      },
+      {
+        "id": 32,
+        "title": "Southeast Asian Conference on Geophysics",
+        "authors": "RM Rachmat Sule, A Dian Nugraha, R Verdhora Ry",
+        "venue": "IOP Conference Series: Earth and Environmental Science 62 (1), 011001, 2017",
+        "year": 2017,
+        "type": "Prosiding/Konferensi",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:eQOLeE2rZwMC"
+      },
+      {
+        "id": 33,
+        "title": "Improved location of microseismic events in borehole monitoring by inclusion of particle motion analysis: A case study at a CBM field in Indonesia",
+        "authors": "R Verdhora Ry, T Septyana, S Widiyantoro, AD Nugraha, A Ardjuna",
+        "venue": "IOP Conference Series: Earth and Environmental Science 62 (1), 012025, 2017",
+        "year": 2017,
+        "type": "Prosiding/Konferensi",
+        "citations": 5,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:YsMSGLbcyi4C"
+      },
+      {
+        "id": 34,
+        "title": "Hydrocarbon prospect derived from attributes analysis on low-frequency passive seismic survey: a case study from Kalimantan, Indonesia",
+        "authors": "B Sugiartono Prabowo, R Verdhora Ry, A Dian Nugraha, K Siska",
+        "venue": "IOP Conference Series: Earth and Environmental Science 62 (1), 012020, 2017",
+        "year": 2017,
+        "type": "Prosiding/Konferensi",
+        "citations": 7,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:W7OEmFMy1HYC"
+      },
+      {
+        "id": 35,
+        "title": "Seismicity study of volcano-tectonic in and around Tangkuban Parahu active volcano in West Java region, Indonesia",
+        "authors": "RV Ry, A Priyono, AD Nugraha, A Basuki",
+        "venue": "AIP Conference Proceedings 1730 (1), 020004, 2016",
+        "year": 2016,
+        "type": "Prosiding/Konferensi",
+        "citations": 17,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:9yKSN-GCB0IC"
+      },
+      {
+        "id": 36,
+        "title": "Locating events using borehole Microseismic monitoring by inclusion of particle motion analysis: a case study from Indonesia",
+        "authors": "R Ry, A Nugraha",
+        "venue": "International Conference and Exhibition, Barcelona, Spain, 3-6 April 2016 …, 2016",
+        "year": 2016,
+        "type": "Prosiding/Konferensi",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:qjMakFHDy7sC"
+      },
+      {
+        "id": 37,
+        "title": "Pencitraan Mikroseismik Lubang-Bor pada Hydraulic Fracturing: Studi Kasus Reservoir Coal Bed Methane",
+        "authors": "RV Ry",
+        "venue": "Institut Teknologi Bandung, 2016",
+        "year": 2016,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:Y0pCki6q_DkC"
+      },
+      {
+        "id": 38,
+        "title": "Reservoir characterization around geothermal field, West Java, Indonesia derived from 4-D seismic tomography",
+        "authors": "RV Ry, AD Nugraha",
+        "venue": "IOP Conference Series: Earth and Environmental Science 29 (1), 012001, 2016",
+        "year": 2016,
+        "type": "Prosiding/Konferensi",
+        "citations": 9,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:IjCSPb-OGe4C"
+      },
+      {
+        "id": 39,
+        "title": "Improve earthquake hypocenter using adaptive simulated annealing inversion in regional tectonic, volcano tectonic, and geothermal observation",
+        "authors": "RV Ry, AD Nugraha",
+        "venue": "AIP Conference Proceedings 1658 (1), 030004, 2015",
+        "year": 2015,
+        "type": "Prosiding/Konferensi",
+        "citations": 8,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:u5HHmVD_uO8C"
+      },
+      {
+        "id": 40,
+        "title": "High Resolution Delay Time and Shear Wave Splitting Tomography for Reservoir Monitoring of The “RR” Geothermal Field, West Java, Indonesia Using Micro-earthquake Data",
+        "authors": "RV Ry, T Meidiana, AD Nugraha",
+        "venue": "4th International ITB Geothermal Workshop, 2015",
+        "year": 2015,
+        "type": "Prosiding/Konferensi",
+        "citations": 1,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:2osOgNQ5qMEC"
+      },
+      {
+        "id": 41,
+        "title": "Improve Micro-Earthquake Hypocenter using Simulated Annealing and Travel Time Tomography Inversion in Geothermal Exploration",
+        "authors": "RV Ry, AD Nugraha",
+        "venue": "3rd ITB Geothermal Workshop 2014, 2014",
+        "year": 2014,
+        "type": "Prosiding/Konferensi",
+        "citations": 1,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:d1gkVwhDpl0C"
+      },
+      {
+        "id": 42,
+        "title": "Aplikasi Metode Inversi Simulated Annealing pada Penentuan Hiposenter Gempa Mikro dan Tomografi Waktu Tunda 3-D Struktur Kecepatan Seismik untuk Studi Kasus Lapangan Panas Bumi …",
+        "authors": "RV Ry",
+        "venue": "Institut Teknologi Bandung, 2013",
+        "year": 2013,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:Tyk-4Ss8FVUC"
+      },
+      {
+        "id": 43,
+        "title": "Penentuan Hiposenter Gempa Mikro Menggunakan Metode Inversi Simulated Annealing pada Lapangan Geotermal “RR”",
+        "authors": "RV Ry, AD Nugraha",
+        "venue": "Jurnal Geofisika 13 (1), 23-31, 2012",
+        "year": 2012,
+        "type": "Jurnal",
+        "citations": 3,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:u-x6o8ySG0sC"
+      },
+      {
+        "id": 44,
+        "title": "IOP Conference Series: Earth and Environmental Science",
+        "authors": "MJ Rost, RMR Sule, AD Nugraha, RV Ry",
+        "venue": "Publikasi Ilmiah",
+        "year": 0,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:IWHjjKOFINEC"
+      },
+      {
+        "id": 45,
+        "title": "Dam Monitoring of Reservoir-Induced Micro-seismicity in Indonesia",
+        "authors": "R Firmansyah, BS Prabowo, RV Ry, MAC Putriastuti, AD Nugraha, ...",
+        "venue": "Publikasi Ilmiah",
+        "year": 0,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:4DMP91E08xMC"
+      },
+      {
+        "id": 46,
+        "title": "3-D Delay Time Seismic Tomography in “RR” Geothermal Field Exploration",
+        "authors": "RV Ry, AD Nugraha",
+        "venue": "Publikasi Ilmiah",
+        "year": 0,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:_FxGoFyzp5QC"
+      },
+      {
+        "id": 47,
+        "title": "Hypocenter Determination and 3D Velocity Structure Tomography: Simulated Annealing and Least Squares Approach",
+        "authors": "RV Ry, AD Nugraha",
+        "venue": "Publikasi Ilmiah",
+        "year": 0,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:zYLM7Y9cAGgC"
+      },
+      {
+        "id": 48,
+        "title": "Jurnal GEOFISIKA",
+        "authors": "A Syahputra, S Darmawan, H Danusaputro, T Yulianto, AF Akbar, ...",
+        "venue": "Publikasi Ilmiah",
+        "year": 0,
+        "type": "Jurnal",
+        "citations": 0,
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tAR_1bsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=tAR_1bsAAAAJ:UeHWp8X0CEIC"
+      }
+    ]
+  },
+  "scopus": {
+    "document_count": 33,
+    "citation_count": null,
+    "h_index": null
+  }
+}
