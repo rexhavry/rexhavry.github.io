@@ -2,8 +2,8 @@ name: Auto-Update Academic Data
 
 on:
   schedule:
-    # Jalan otomatis setiap hari Senin pukul 07:00 WIB (00:00 UTC)
-    - cron: "0 0 * * 1"
+    # Jalan otomatis setiap hari Selasa pukul 18:40 WIB (11:40 UTC)
+    - cron: "40 11 * * 2"
   workflow_dispatch: # Memungkinkan tombol Run manual kapan saja
 
 permissions:
